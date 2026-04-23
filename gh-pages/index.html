@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Gran Caffè L'Aquila · Tours</title>
+    <meta name="description" content="Choose your tour: Gelato or Coffee." />
+    <meta property="og:title" content="Gran Caffè L'Aquila · Tours" />
+    <meta property="og:description" content="Choose your tour: Gelato or Coffee." />
+    <meta property="og:image" content="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=1200&q=80" />
+    <style>
+      :root{
+        --bg:#0e0600;
+        --fg:#f5f0e8;
+        --muted:rgba(245,240,232,.72);
+        --gold:#c9a84c;
+        --gold-dim:rgba(201,168,76,.25);
+        --card:rgba(255,255,255,.04);
+      }
+      *{box-sizing:border-box}
+      html,body{height:100%}
+      body{
+        margin:0;
+        font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+        background: radial-gradient(1200px 700px at 20% 10%, rgba(201,168,76,.10), transparent 55%),
+                    radial-gradient(900px 600px at 85% 35%, rgba(201,168,76,.07), transparent 60%),
+                    var(--bg);
+        color:var(--fg);
+      }
+      a{color:inherit;text-decoration:none}
+      .wrap{max-width:980px;margin:0 auto;padding:72px 20px 80px}
+      .k{font-size:12px;letter-spacing:.22em;text-transform:uppercase;opacity:.7}
+      h1{margin:14px 0 10px;font-size:44px;letter-spacing:.01em;line-height:1.05}
+      p{margin:0;max-width:64ch;color:var(--muted);line-height:1.6}
+      .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:34px}
+      .card{
+        display:block;
+        padding:20px 20px 18px;
+        border:1px solid var(--gold-dim);
+        border-radius:16px;
+        background:linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.02));
+        transition:transform .18s ease, border-color .18s ease, background .18s ease;
+        position:relative;
+        overflow:hidden;
+      }
+      .card::after{
+        content:"";
+        position:absolute;inset:0;
+        background:radial-gradient(600px 220px at 20% 0%, rgba(201,168,76,.18), transparent 60%);
+        opacity:.0;
+        transition:opacity .18s ease;
+        pointer-events:none;
+      }
+      .card:hover{
+        transform:translateY(-2px);
+        border-color:rgba(201,168,76,.60);
+        background:linear-gradient(180deg, rgba(255,255,255,.08), rgba(255,255,255,.03));
+      }
+      .card:hover::after{opacity:1}
+      .title{margin-top:10px;font-size:22px;letter-spacing:.01em}
+      .sub{margin-top:8px;color:var(--muted);line-height:1.55}
+      .arrow{margin-top:14px;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:rgba(201,168,76,.95)}
+      footer{margin-top:52px;color:rgba(245,240,232,.42);font-size:12px;line-height:1.6}
+      .links{margin-top:10px;display:flex;gap:14px;flex-wrap:wrap}
+      .links a{opacity:.75}
+      .links a:hover{opacity:1;color:var(--gold)}
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <div class="k">Gran Caffè L'Aquila · Philadelphia</div>
+      <h1>Welcome</h1>
+      <p>Choose the experience you want to explore.</p>
+
+      <section class="grid" aria-label="Tour selection">
+        <a class="card" href="./Gelato/Gelato.html">
+          <div class="k">Tour</div>
+          <div class="title">Gelato</div>
+          <div class="sub">Story, comparisons, and the “Magnificent Seven”.</div>
+          <div class="arrow">Open →</div>
+        </a>
+
+        <a class="card" href="./Caffe/caffeTour.html">
+          <div class="k">Tour</div>
+          <div class="title">Coffee</div>
+          <div class="sub">Five blends, five cities: an aromatic journey.</div>
+          <div class="arrow">Open →</div>
+        </a>
+      </section>
+
+      <footer>
+        <div>Upload the <strong>gh-pages</strong> folder as your repo root (or copy its contents into the root).</div>
+        <div class="links" aria-label="External links">
+          <a href="https://grancaffelaquila.com" target="_blank" rel="noopener noreferrer">Official website</a>
+          <a href="https://grancaffelaquila.com/pages/gelato-menu" target="_blank" rel="noopener noreferrer">Gelato menu</a>
+          <a href="https://grancaffelaquila.com/collections/coffee" target="_blank" rel="noopener noreferrer">Coffee Blends</a>
+        </div>
+      </footer>
+    </main>
+  </body>
+</html>
+
